@@ -1,0 +1,6 @@
+aiosend==2.1.1
+aiogram==3.20.0
+aiosqlite==0.21.0
+sqlalchemy==2.0.40
+apscheduler==3.11.0
+python-dateutil==2.9.0.post0
